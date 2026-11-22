@@ -5244,6 +5244,8 @@ categories:
         description: "SEO and marketing skills for agents"
       - url: https://github.com/getopenpost/openpost
         description: "Create, adapt, schedule and track social posts"
+      - url: https://github.com/burmanharry/spillmark-mcp
+        description: "Read-only Amazon profit, fee, ACoS, and geo-holdout MCP tools at https://spillmark.com/mcp."
       - url: https://github.com/bzsasson/screaming-frog-mcp
         description: "Run Screaming Frog crawls and read the exports"
       - url: https://github.com/mikusnuz/meta-ads-mcp
